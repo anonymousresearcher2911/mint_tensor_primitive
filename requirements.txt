@@ -1,0 +1,17 @@
+# Install pyscamp via conda-forge BEFORE running pip install -r requirements.txt:
+#   conda install -c conda-forge pyscamp-gpu   # GPU + CPU fallback (Linux/Windows)
+#   conda install -c conda-forge pyscamp-cpu   # CPU only (macOS, or any platform)
+#
+# torch is also best installed via the PyTorch channel to get the right CUDA build:
+#   conda install pytorch -c pytorch            # CPU
+#   conda install pytorch pytorch-cuda=12.1 -c pytorch -c nvidia  # CUDA
+
+numpy>=1.26,<2.0
+pandas>=2.0
+scipy>=1.12
+matplotlib>=3.8
+torch>=2.2
+tensorly>=0.8
+scikit-learn>=1.3
+kneed>=0.7
+tqdm>=4.0

@@ -1,0 +1,7 @@
+figures/
+__pycache__/
+*.npz
+*.pyc
+*.png
+*.svg
+*.pdf
